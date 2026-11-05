@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --color-ink: #0c1b33;        /* WappFlow navy (logo wordmark): rail and primary text */
+  --color-ink-2: #1d3152;
+  --color-ink-3: #5b6a82;      /* secondary text */
+  --color-paper: #f5f7f9;      /* app ground */
+  --color-line: #e2e7ee;
+  --color-signal: #02af47;     /* WappFlow green (logo): send, delivered, read */
+  --color-signal-deep: #038a3a;
+  --color-signal-glow: #2fd24a;
+  --color-signal-wash: #e3f7e9;
+  --color-amber: #e39b2d;      /* time pressure: 24h window, trials */
+  --color-amber-wash: #fcf1df;
+  --color-danger: #c8412f;
+  --color-danger-wash: #fbe9e6;
+  --color-bubble-out: #dcf5e6;
+  --color-note: #fff6d6;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { margin: 0; background: #fff; color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--color-signal); outline-offset: 2px; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
