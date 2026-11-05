@@ -9,13 +9,13 @@ export const CONTACT = {
 const en = {
   dir: 'ltr',
   switchTo: 'العربية',
-  nav: { product: 'Product', solutions: 'Solutions', pricing: 'Pricing', faq: 'FAQ', login: 'Log in', trial: 'Start free trial', dashboard: 'Open dashboard' },
+  nav: { product: 'Product', solutions: 'Solutions', pricing: 'Pricing', faq: 'FAQ', login: 'Log in', trial: 'Get started', dashboard: 'Open dashboard' },
   hero: {
     title: 'Every customer conversation, answered on WhatsApp.',
     body: 'WappFlow gives your team one shared WhatsApp inbox, broadcast campaigns, a no-code chatbot and automatic order updates. In Arabic and English.',
-    primary: 'Start free trial',
+    primary: 'Get started',
     secondary: 'Talk to sales',
-    note: (days) => `${days}-day free trial · No credit card · Cancel anytime`,
+    note: (days) => (days > 0 ? `${days}-day free trial · No credit card · Cancel anytime` : 'Explore every feature free · Pay when you go live · Cancel anytime'),
   },
   phone: {
     business: 'Qahwa House',
@@ -34,7 +34,7 @@ const en = {
   facts: [
     { title: 'Official WhatsApp Business Platform', body: 'Built on the Cloud API from Meta. No risky unofficial bridges.' },
     { title: 'Arabic and English', body: 'Right-to-left messages, Arabic keywords and templates.' },
-    { title: 'Pay with KNET or card', body: 'Local pricing in KWD with monthly or yearly plans.' },
+    { title: 'Pay by card or PayPal', body: 'Clear pricing in KWD with monthly or yearly plans. Pay by Visa, Mastercard or PayPal.' },
     { title: 'Connects to your store', body: 'Shopify, WooCommerce and a REST API for anything else.' },
   ],
   solutions: {
@@ -93,7 +93,7 @@ const en = {
   steps: {
     title: 'Live on WhatsApp in an afternoon',
     items: [
-      { title: 'Create your workspace', body: 'Sign up and invite your team. Your trial starts right away.' },
+      { title: 'Create your workspace', body: 'Sign up, invite your team and explore every feature with a demo number.' },
       { title: 'Connect your number', body: 'Link your WhatsApp Business number. We guide you through the Meta setup.' },
       { title: 'Turn on what you need', body: 'Import contacts, switch on the welcome chatbot and send your first campaign.' },
     ],
@@ -106,11 +106,11 @@ const en = {
   },
   pricing: {
     title: 'Simple plans in Kuwaiti dinar',
-    body: 'Start with a free trial. Upgrade, downgrade or cancel whenever you like.',
+    body: 'Explore free, then choose the plan that fits. Upgrade, downgrade or cancel whenever you like.',
     monthly: 'Monthly', yearly: 'Yearly', yearlyNote: '2 months free',
     perMonth: '/ month', perYear: '/ year',
     recommended: 'Recommended',
-    cta: 'Start free trial',
+    cta: 'Get started',
     unlimited: 'Unlimited',
     limits: { contacts: 'contacts', monthly_messages: 'messages / month', agents: 'team members', numbers: 'WhatsApp numbers', flows: 'live chatbots' },
     features: { campaigns: 'Broadcast campaigns', inbox: 'Shared team inbox', flows: 'Chatbot builder', commerce: 'Store orders and automations', api: 'API and webhooks' },
@@ -124,10 +124,10 @@ const en = {
       { q: 'Do I pay Meta separately?', a: 'Yes. Meta charges a small fee for template conversations (marketing, utility and authentication messages) directly to your WhatsApp Business account. Replies inside 24 hours of a customer message are free. Your WappFlow plan covers the software.' },
       { q: 'Does it work in Arabic?', a: 'Fully. Customers can write in Arabic, chatbots can trigger on Arabic keywords, templates can be in Arabic and messages display right-to-left.' },
       { q: 'How many people on my team can use it?', a: 'It depends on your plan. Each team member gets their own login, and conversations can be assigned to specific people.' },
-      { q: 'What happens after the free trial?', a: 'Choose a plan and pay by KNET, card or bank transfer. If you do nothing, your workspace pauses and your data stays safe until you decide.' },
+      { q: 'Can I try it before paying?', a: 'Yes. Sign up and explore every feature with a demo number. To connect your real WhatsApp number and send messages, choose a plan and pay by Visa, Mastercard or PayPal. If a renewal is not paid, your workspace pauses and your data stays safe.' },
     ],
   },
-  cta: { title: 'Ready to answer every customer on WhatsApp?', body: 'Set up WappFlow today and send your first campaign this week.', primary: 'Start free trial', secondary: 'Talk to sales' },
+  cta: { title: 'Ready to answer every customer on WhatsApp?', body: 'Set up WappFlow today and send your first campaign this week.', primary: 'Get started', secondary: 'Talk to sales' },
   footer: {
     tagline: 'The WhatsApp Business platform for growing teams in the Gulf.',
     product: 'Product', company: 'Company', legal: 'Legal',
@@ -140,13 +140,13 @@ const en = {
 const ar = {
   dir: 'rtl',
   switchTo: 'English',
-  nav: { product: 'المنتج', solutions: 'الحلول', pricing: 'الأسعار', faq: 'الأسئلة الشائعة', login: 'تسجيل الدخول', trial: 'ابدأ تجربتك المجانية', dashboard: 'لوحة التحكم' },
+  nav: { product: 'المنتج', solutions: 'الحلول', pricing: 'الأسعار', faq: 'الأسئلة الشائعة', login: 'تسجيل الدخول', trial: 'ابدأ الآن', dashboard: 'لوحة التحكم' },
   hero: {
     title: 'كل محادثة مع عملائك، يتم الرد عليها في واتساب.',
     body: 'يمنح WappFlow فريقك صندوق وارد مشترك لواتساب، وحملات جماعية، وروبوت محادثة بدون برمجة، وتحديثات تلقائية للطلبات. بالعربية والإنجليزية.',
-    primary: 'ابدأ تجربتك المجانية',
+    primary: 'ابدأ الآن',
     secondary: 'تواصل مع المبيعات',
-    note: (days) => `تجربة مجانية ${days} يوماً · بدون بطاقة · إلغاء في أي وقت`,
+    note: (days) => (days > 0 ? `تجربة مجانية ${days} يوماً · بدون بطاقة · إلغاء في أي وقت` : 'جرّب كل المزايا مجاناً · ادفع عند التشغيل الفعلي · إلغاء في أي وقت'),
   },
   phone: {
     business: 'بيت القهوة',
@@ -165,7 +165,7 @@ const ar = {
   facts: [
     { title: 'منصة واتساب للأعمال الرسمية', body: 'مبني على Cloud API من Meta، بدون حلول غير رسمية تعرّض رقمك للحظر.' },
     { title: 'عربي وإنجليزي', body: 'رسائل من اليمين لليسار، وكلمات مفتاحية وقوالب بالعربية.' },
-    { title: 'ادفع بالكي نت أو البطاقة', body: 'أسعار محلية بالدينار الكويتي، شهرية أو سنوية.' },
+    { title: 'ادفع بالبطاقة أو PayPal', body: 'أسعار واضحة بالدينار الكويتي، شهرية أو سنوية. ادفع بفيزا أو ماستركارد أو PayPal.' },
     { title: 'يرتبط بمتجرك', body: 'Shopify وWooCommerce وواجهة برمجية لأي نظام آخر.' },
   ],
   solutions: {
@@ -224,7 +224,7 @@ const ar = {
   steps: {
     title: 'جاهز على واتساب خلال ساعات',
     items: [
-      { title: 'أنشئ مساحة العمل', body: 'سجّل وادعُ فريقك، وتبدأ تجربتك فوراً.' },
+      { title: 'أنشئ مساحة العمل', body: 'سجّل وادعُ فريقك وجرّب كل المزايا برقم تجريبي.' },
       { title: 'اربط رقمك', body: 'اربط رقم واتساب للأعمال، ونرشدك خطوة بخطوة في إعداد Meta.' },
       { title: 'فعّل ما تحتاجه', body: 'استورد جهات الاتصال، وشغّل روبوت الترحيب، وأرسل أول حملة.' },
     ],
@@ -237,11 +237,11 @@ const ar = {
   },
   pricing: {
     title: 'باقات واضحة بالدينار الكويتي',
-    body: 'ابدأ بتجربة مجانية، ورقِّ أو خفّض أو ألغِ باقتك متى شئت.',
+    body: 'جرّب مجاناً ثم اختر الباقة المناسبة، ورقِّ أو خفّض أو ألغِ باقتك متى شئت.',
     monthly: 'شهري', yearly: 'سنوي', yearlyNote: 'شهران مجاناً',
     perMonth: '/ شهرياً', perYear: '/ سنوياً',
     recommended: 'الأنسب',
-    cta: 'ابدأ تجربتك المجانية',
+    cta: 'ابدأ الآن',
     unlimited: 'غير محدود',
     limits: { contacts: 'جهة اتصال', monthly_messages: 'رسالة شهرياً', agents: 'أعضاء الفريق', numbers: 'أرقام واتساب', flows: 'روبوتات نشطة' },
     features: { campaigns: 'الحملات الجماعية', inbox: 'صندوق الوارد المشترك', flows: 'منشئ روبوت المحادثة', commerce: 'طلبات المتجر والأتمتة', api: 'الواجهة البرمجية وWebhooks' },
@@ -255,10 +255,10 @@ const ar = {
       { q: 'هل أدفع لـ Meta بشكل منفصل؟', a: 'نعم. تفرض Meta رسوماً بسيطة على محادثات القوالب (التسويق والخدمات والتحقق) مباشرة على حساب واتساب للأعمال الخاص بك. الردود خلال ٢٤ ساعة من رسالة العميل مجانية. باقة WappFlow تغطي البرنامج.' },
       { q: 'هل يدعم اللغة العربية؟', a: 'بالكامل. يمكن لعملائك الكتابة بالعربية، ويمكن تشغيل الروبوت بكلمات عربية، وإنشاء قوالب عربية، وتظهر الرسائل من اليمين لليسار.' },
       { q: 'كم شخصاً من فريقي يمكنه الاستخدام؟', a: 'حسب باقتك. لكل عضو حساب دخول خاص، ويمكن توزيع المحادثات على أشخاص محددين.' },
-      { q: 'ماذا يحدث بعد انتهاء التجربة المجانية؟', a: 'اختر باقة وادفع بالكي نت أو البطاقة أو التحويل البنكي. إذا لم تفعل شيئاً، تتوقف مساحة العمل مؤقتاً وتبقى بياناتك محفوظة حتى تقرر.' },
+      { q: 'هل يمكنني التجربة قبل الدفع؟', a: 'نعم. سجّل وجرّب كل المزايا برقم تجريبي. لربط رقم واتساب الحقيقي وإرسال الرسائل اختر باقة وادفع بفيزا أو ماستركارد أو PayPal. وإذا لم يُدفع التجديد تتوقف مساحة العمل مؤقتاً وتبقى بياناتك محفوظة.' },
     ],
   },
-  cta: { title: 'جاهز للرد على كل عملائك في واتساب؟', body: 'جهّز WappFlow اليوم وأرسل أول حملة هذا الأسبوع.', primary: 'ابدأ تجربتك المجانية', secondary: 'تواصل مع المبيعات' },
+  cta: { title: 'جاهز للرد على كل عملائك في واتساب؟', body: 'جهّز WappFlow اليوم وأرسل أول حملة هذا الأسبوع.', primary: 'ابدأ الآن', secondary: 'تواصل مع المبيعات' },
   footer: {
     tagline: 'منصة واتساب للأعمال للفرق المتنامية في الخليج.',
     product: 'المنتج', company: 'الشركة', legal: 'قانوني',

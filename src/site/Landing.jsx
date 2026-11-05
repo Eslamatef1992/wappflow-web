@@ -457,7 +457,7 @@ export default function Landing() {
     <div className={cx('wf-site bg-paper text-ink', lang === 'ar' && 'is-ar')}>
       <Nav t={t} lang={lang} setLang={setLang} />
       <main>
-        <Hero t={t} trialDays={config?.trialDays || 14} />
+        <Hero t={t} trialDays={config?.trialDays ?? 0} />
         <Facts t={t} />
         <Solutions t={t} />
         <Features t={t} />
