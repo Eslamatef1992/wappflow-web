@@ -361,8 +361,34 @@ function Pricing({ t, plans, lang }) {
           ))}
         </div>
         <p className="mt-6 text-[13.5px] text-ink-3 max-w-[80ch]">{t.pricing.metaNote}</p>
+        <MetaRates r={t.pricing.rates} />
       </div>
     </section>
+  );
+}
+
+function MetaRates({ r }) {
+  if (!r) return null;
+  const tone = { green: 'text-signal-deep', blue: 'text-[#1d4fd8]' };
+  return (
+    <div className="mt-16" id="whatsapp-fees">
+      <h3 className="text-[24px] font-bold tracking-tight">{r.title}</h3>
+      <p className="mt-2 text-ink-2 text-[16px] max-w-[70ch]">{r.body}</p>
+      <div className="mt-7 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {r.items.map((x) => (
+          <div key={x.name} className="rounded-2xl border border-line bg-white p-6">
+            <Icon name={x.icon} size={26} className={tone[x.tone] || 'text-ink'} />
+            <p className="mt-4 text-[17px] font-semibold">{x.name}</p>
+            <p className={cx('mt-2 text-[34px] font-bold leading-none tabular-nums', x.tone === 'green' ? 'text-signal-deep' : 'text-ink')}>
+              <bdi>{x.fils}</bdi> <span className="text-[22px]">{r.fils || 'fils'}</span>
+            </p>
+            <p className="mt-3 text-[14px] text-ink-2">{x.body}</p>
+            {x.usd && <p className="mt-2 text-[13.5px] text-ink-3"><bdi dir="ltr">${x.usd}</bdi> {r.per}</p>}
+          </div>
+        ))}
+      </div>
+      <p className="mt-4 text-[13px] text-ink-3">{r.note}</p>
+    </div>
   );
 }
 

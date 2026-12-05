@@ -115,6 +115,18 @@ const en = {
     limits: { contacts: 'contacts', monthly_messages: 'messages / month', agents: 'team members', numbers: 'WhatsApp numbers', flows: 'live chatbots' },
     features: { campaigns: 'Broadcast campaigns', inbox: 'Shared team inbox', flows: 'Chatbot builder', commerce: 'Store orders and automations', api: 'API and webhooks' },
     metaNote: 'WhatsApp conversation fees are charged by Meta directly to your WhatsApp Business account and are not included in plan prices.',
+    rates: {
+      title: 'WhatsApp message fees from Meta',
+      body: 'On top of your plan, Meta charges a small fee for each template message. These are charged by Meta to your WhatsApp Business account, not by WappFlow.',
+      per: 'per message',
+      items: [
+        { icon: 'file', tone: 'green', name: 'Utility messages', fils: '13.5', usd: '0.044', body: 'Invoices, orders, delivery updates' },
+        { icon: 'megaphone', tone: 'blue', name: 'Marketing messages', fils: '24.4', usd: '0.0792', body: 'Offers, discounts, campaigns' },
+        { icon: 'shield', name: 'Authentication', fils: '13.5', usd: '0.044', body: 'OTP and verification codes' },
+        { icon: 'inbox', name: 'API service replies', fils: '13.5', body: 'First 1,000 eligible replies per number/month are free.' },
+      ],
+      note: 'Rates for Kuwait, shown in fils (1 KWD = 1,000 fils). Meta sets these prices and may change them.',
+    },
   },
   faq: {
     title: 'Questions businesses ask us',
@@ -246,6 +258,19 @@ const ar = {
     limits: { contacts: 'جهة اتصال', monthly_messages: 'رسالة شهرياً', agents: 'أعضاء الفريق', numbers: 'أرقام واتساب', flows: 'روبوتات نشطة' },
     features: { campaigns: 'الحملات الجماعية', inbox: 'صندوق الوارد المشترك', flows: 'منشئ روبوت المحادثة', commerce: 'طلبات المتجر والأتمتة', api: 'الواجهة البرمجية وWebhooks' },
     metaNote: 'رسوم محادثات واتساب تفرضها Meta مباشرة على حساب واتساب للأعمال الخاص بك، ولا تشملها أسعار الباقات.',
+    rates: {
+      title: 'رسوم رسائل واتساب من Meta',
+      body: 'إضافةً إلى باقتك، تفرض Meta رسماً بسيطاً على كل رسالة قالب. تُحصّل هذه الرسوم من Meta على حساب واتساب للأعمال الخاص بك، وليس من WappFlow.',
+      per: 'للرسالة',
+      items: [
+        { icon: 'file', tone: 'green', name: 'رسائل الخدمات', fils: '13.5', usd: '0.044', body: 'الفواتير والطلبات وتحديثات التوصيل' },
+        { icon: 'megaphone', tone: 'blue', name: 'الرسائل التسويقية', fils: '24.4', usd: '0.0792', body: 'العروض والخصومات والحملات' },
+        { icon: 'shield', name: 'رسائل التحقق', fils: '13.5', usd: '0.044', body: 'رموز التحقق OTP' },
+        { icon: 'inbox', name: 'ردود خدمة العملاء عبر API', fils: '13.5', body: 'أول 1,000 رد مؤهل لكل رقم شهرياً مجاناً.' },
+      ],
+      note: 'الأسعار للكويت بالفلس (1 د.ك = 1,000 فلس). تحدد Meta هذه الأسعار وقد تغيّرها.',
+      fils: 'فلس',
+    },
   },
   faq: {
     title: 'أسئلة يطرحها علينا أصحاب الأعمال',
