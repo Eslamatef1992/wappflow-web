@@ -65,3 +65,7 @@
 @media (prefers-reduced-motion: reduce) {
   .wf-chip { opacity: 1; transform: none; }
 }
+
+/* live chat box */
+.wf-chat-field { width: 100%; border: 1px solid var(--color-line); border-radius: 10px; padding: 9px 12px; font: inherit; font-size: 14.5px; background: #fff; color: var(--color-ink); }
+.wf-chat-field:focus { outline: 2px solid var(--color-signal); outline-offset: -1px; border-color: transparent; }

@@ -3,6 +3,7 @@ import { Icon } from './icons.jsx';
 import { CONTENT, CONTACT } from './content.js';
 import { app, useConfig } from './config.js';
 import './site.css';
+import LiveChat, { openChat } from './LiveChat.jsx';
 
 // ---------------- language ----------------
 function useLang() {
@@ -173,7 +174,7 @@ function Hero({ t, trialDays }) {
           <p className="mt-5 text-[18px] text-ink-2 max-w-[54ch] leading-relaxed">{t.hero.body}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={app('/signup')} className="wf-btn wf-btn-primary wf-btn-lg">{t.hero.primary}</a>
-            <a href={salesLink()} target="_blank" rel="noreferrer" className="wf-btn wf-btn-ghost wf-btn-lg"><Icon name="phone" size={17} />{t.hero.secondary}</a>
+            <button type="button" onClick={openChat} className="wf-btn wf-btn-ghost wf-btn-lg"><Icon name="chat" size={17} />{t.hero.secondary}</button>
           </div>
           <p className="mt-4 text-[14px] text-ink-3">{t.hero.note(trialDays)}</p>
         </div>
@@ -422,7 +423,7 @@ function Cta({ t }) {
         </div>
         <div className="flex flex-wrap gap-3 lg:justify-end">
           <a href={app('/signup')} className="wf-btn wf-btn-lg bg-white text-ink hover:bg-white/90">{t.cta.primary}</a>
-          <a href={salesLink()} target="_blank" rel="noreferrer" className="wf-btn wf-btn-lg border border-white/50 text-white hover:bg-white/10">{t.cta.secondary}</a>
+          <button type="button" onClick={openChat} className="wf-btn wf-btn-lg border border-white/50 text-white hover:bg-white/10"><Icon name="chat" size={17} />{t.cta.secondary}</button>
         </div>
       </div>
     </section>
@@ -495,6 +496,7 @@ export default function Landing() {
         <Cta t={t} />
       </main>
       <Footer t={t} />
+      <LiveChat lang={lang} whatsapp={CONTACT.whatsapp} />
     </div>
   );
 }
